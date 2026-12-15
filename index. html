@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TKJ SMK Banjar Asri</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fc;
+    color: #17233b;
+    line-height: 1.6;
+}
+
+header {
+    background: #071b3a;
+    color: white;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 18px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #20d9f2;
+}
+
+.hero {
+    min-height: 520px;
+    background: linear-gradient(120deg, #071b3a, #1265bd);
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 70px 8%;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    max-width: 650px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #20d9f2;
+    color: #071b3a;
+    padding: 12px 22px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section {
+    padding: 65px 8%;
+}
+
+.judul {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.judul h2 {
+    color: #0752a5;
+    font-size: 30px;
+}
+
+.judul p {
+    color: #68758b;
+}
+
+.profil {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    align-items: center;
+}
+
+.profil-box {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px #00000010;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px #00000010;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+}
+
+.card h3 {
+    color: #0752a5;
+    margin-bottom: 10px;
+}
+
+.soft {
+    background: #eaf1fa;
+}
+
+.visi {
+    background: #071b3a;
+    color: white;
+    border-radius: 12px;
+    padding: 30px;
+}
+
+.visi h3 {
+    color: #20d9f2;
+    margin-bottom: 10px;
+}
+
+.kontak {
+    text-align: center;
+    background: white;
+    border-radius: 12px;
+    padding: 35px;
+}
+
+footer {
+    background: #071b3a;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media(max-width: 800px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .profil,
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">TKJ | SMK BANJAR ASRI</div>
+
+    <nav>
+        <a href="#beranda">Beranda</a>
+        <a href="#profil">Profil</a>
+        <a href="#kompetensi">Kompetensi</a>
+        <a href="#pelajaran">Pelajaran</a>
+        <a href="#visi">Visi Misi</a>
+        <a href="#karier">Karier</a>
+        <a href="#kontak">Kontak</a>
+    </nav>
+</header>
+
+<!-- BERANDA -->
+<section class="hero" id="beranda">
+    <div>
+        <h1>TEKNIK KOMPUTER<br>DAN JARINGAN</h1>
+
+        <p>
+            Selamat datang di website resmi profil jurusan
+            Teknik Komputer dan Jaringan SMK Banjar Asri.
+            Membangun generasi yang kreatif, terampil,
+            inovatif, dan siap menghadapi perkembangan teknologi.
+        </p>
+
+        <a href="#profil" class="btn">Jelajahi Jurusan</a>
+    </div>
+</section>
+
+<!-- PROFIL -->
+<section id="profil">
+    <div class="judul">
+        <h2>Profil Jurusan</h2>
+        <p>Mengenal lebih dekat jurusan TKJ SMK Banjar Asri</p>
+    </div>
+
+    <div class="profil">
+        <div>
+            <h2>Teknik Komputer dan Jaringan</h2>
+
+            <p>
+                Teknik Komputer dan Jaringan merupakan kompetensi
+                keahlian yang mempelajari teknologi komputer,
+                perangkat keras, perangkat lunak, jaringan komputer,
+                server, keamanan jaringan, dan teknologi informasi.
+            </p>
+
+            <br>
+
+            <p>
+                Peserta didik dibekali pengetahuan teori dan
+                keterampilan praktik agar mampu mengikuti
+                perkembangan teknologi digital.
+            </p>
+        </div>
+
+        <div class="profil-box">
+            <h2>Kenapa Memilih TKJ?</h2>
+            <p>✓ Belajar teknologi komputer.</p>
+            <p>✓ Memahami jaringan internet.</p>
+            <p>✓ Praktik konfigurasi jaringan.</p>
+            <p>✓ Belajar membuat website.</p>
+            <p>✓ Memiliki peluang kerja bidang IT.</p>
+        </div>
+    </div>
+</section>
+
+<!-- KOMPETENSI -->
+<section class="soft" id="kompetensi">
+    <div class="judul">
+        <h2>Kompetensi Keahlian</h2>
+        <p>Kemampuan yang dipelajari oleh siswa TKJ</p>
+    </div>
+
+    <div class="grid">
+
+       
